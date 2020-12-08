@@ -95,4 +95,22 @@ addpath(fullfile(currentDir , 'hebi'));
 hebi_load(); % explicitly pre-load library
 end
 ```
-2. Run HebiLookup. If all the modules aren’t listed, see the [Module Discovery section](https://docs.hebi.us/tools.html#module-discovery)
+2. Run HebiLookup. If all the modules aren’t listed, see the [Module Discovery section](https://docs.hebi.us/tools.html#module-discovery) in the documentation.
+3. Make a group of actuators.
+```
+family = '3dof';
+names = {'Base', 'Shoulder', 'Elbow'};
+group = HebiLookup.newGroupFromNames(family, names);
+```
+When that has been completed, the actuators can be commanded as so:
+``` 
+% Send a position command to a group with three actuators
+cmd = CommandStruct();
+tic;
+while toc < 1:
+      cmd.position = [0 0 0];
+      group.send(cmd); 
+      pause(0.01);
+      toc;
+end
+```
