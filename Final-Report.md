@@ -47,3 +47,31 @@ The majority of the bonus work will be in the “think” section. Once the robo
 **Task 1: Build the HEBI 3-DOF Arm**
 
 After acquiring the materials from Prof. Davidson, the arm was assembled in a 3DOF arm system. We essentially had HEBI’s standard 4DOF arm kit, so we assembled it according to HEBI’s instruction manual: https://docs.hebi.us/resources/kits/assyInstructions/A-2085-04_Manual.pdf. The picture below is the assembled arm, with ethernet cords connecting the modules. A provided power splitter sits in the first linkage. It has a direct connection to the power supply, and outputs power to all 3 modules. (If more modules were to be connected, a second power splitter would need to be used, in which case the third module would be powered from the second splitter.)
+
+See the Hardware and Software section for the BOM. The purchases we made were from DigiKey.
+
+Task 1 was originally worth 10 points; these points were split into 5 each for Task 1 and Task 1.5, as indicated by bold in the task table.
+
+**Task 2: Mount Arm to 80/20**
+We acquired some 8020 from the scrap pile in Graf. The kit came with mounting materials for a double 8020 rail, so it was bolted to said rail and the rail was clamped to a table. Initially we had thought an H-bar would be sufficient, but given the high torques involved, clamping it to a table was a better option.
+
+**Task 3: Assemble the Power Supply and Adapter**
+Hannah wrote instructions and Natasha soldered. Natasha’s first attempt to solder the ground wire failed, and she didn’t have a solder sucker on hand, which made the removal very difficult. Lesson learned: also get a solder sucker when ordering soldering supplies.
+
+The picture below demonstrates the finished cable assembly.
+
+Hannah’s (informal) instructions can be found in the [soldering instructions document](https://docs.google.com/document/d/1QfzcP89LADyoXh9gQq1vzrBpQjMFA3mCPqD5te5XS5w/edit?usp=sharing).
+
+**Task 4: Hook Up and Power the HEBI Arm**
+The HEBI arm was successfully connected to power, and when it was plugged in, all the LED lights lit up on the modules. Thankfully, we had no issues in this step, as we chose the correct power components.
+
+**Task 5: Connect the Arm to Scope**
+The native HEBI software used with the modules is called Scope. Aiden downloaded the program and attempted to connect to the modules. This was more difficult than we anticipated, due to the network requirements of the modules. As we explain in the Setup document, the arms need to be permanently wired to a router via an ethernet cable. We found that, during setup, the laptop running the software also had to be wired to the router. After the modules were successfully connected and rebooted, the computer could be wirelessly connected to the same router for operation. However, we found that the consistency of that connection affected the smoothness of the robot’s movements, so, in the future, it might be best to have a wired connection to the computer as well. 
+
+The following screenshot demonstrates that all three of the modules successfully connected to the Scope software, based on the green dots beside the module names on the left side of the screen.
+
+**Task 6: Choose API**
+The team chose MATLAB as the programming language; this was upon recommendation from Prof. Davidson, as it is what he would prefer for class. Documentation for the MATLAB API can be found on the [HEBI Documentation](https://docs.hebi.us/tools.html#matlab-api) website. 
+
+**Task 7: Move One Actuator with Scope**
+In Scope, on the Monitoring page, there are several sliders at the bottom. Depending on which are activated (checked), different control methods are used to rotate the modules. Moving one actuator at a time with Scope is demonstrated in the video. 
