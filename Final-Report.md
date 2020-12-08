@@ -25,7 +25,7 @@ The majority of the bonus work will be in the “think” section. Once the robo
 ## Power components:
 |Description | Part number | Vendor | Unit price | Quantity | Total Price |
 | --- | --- | --- | --- | --- | --- |
-| 24 V 200W Power Supply | MWA220024A-12A (8 pin DIN output) | [Digitkey](https://www.digikey.com/en/products/detail/inventus-power/MWA220024A-12A/2765235) | $103.20 | 1 | $103.20 |
+| 24 V 200W Power Supply | MWA220024A-12A (8 pin DIN output) | [Digikey](https://www.digikey.com/en/products/detail/inventus-power/MWA220024A-12A/2765235) | $103.20 | 1 | $103.20 |
 | Output adapter | Switchcraft 62GB8FX (8 pin plug -> solder ends) | [Digikey](https://www.digikey.com/en/products/detail/switchcraft-inc/62GB8FX/1289315?s=N4IgTCBcDaIMoHcCWAXAxgCzQJwIYDMUACANjAHEAhADgDEANEAXQF8g) | $14.94 | 1 | $4.94 |
 | Standard input cable | Like a desktop | [Digikey](https://www.digikey.com/en/products/detail/inventus-power/67400-185-EB/7606680?s=N4IgTCBcDaIAQDYDsAWADGgtARgBwFZMBRAIRAF0BfIA) | $4.03 | 1 | $4.03 |
 | Solder | 1 oz lead free, flux core solder wire | [Digikey](https://www.digikey.com/en/products/detail/chip-quik-inc/RASWLF-031-1OZ/9681997) | $7.06 | 1 | $7.06 |
