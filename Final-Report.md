@@ -32,3 +32,13 @@ The majority of the bonus work will be in the “think” section. Once the robo
 | Heat shrink 3/4" | Around the output adapter for safety | [Digitkey](https://www.digikey.com/en/products/detail/qualtek/Q2-F-RK2-3-4-01-6IN-12/1692277) | $3.75 | 1 | $3.75 |
 | Heat shrink 1/8" | For around each lead | [Digitkey](https://www.digikey.com/en/products/detail/qualtek/Q2-Z-RK1-1-8-01-6IN-28/1210237) | $1.26 | 1 | $1.26 |
 | --- | --- | --- | --- | Total | $124.24 |
+
+## Software
+* [Scope](https://docs.hebi.us/tools.html#scope-gui): This is HEBI’s GUI that allows basic tasks to be performed. These include: sending position, velocity, and effort commands, receiving feedback from the modules in a real-time graphical format, and naming modules. This GUI is useful for checking connectivity of the modules and each module to be able to name them; however, we found that using the MATLAB API allowed for much more customization and complex motions of the arm. Because of this the Scope GUI was used purely to set up the arm initially and check the module’s connection. 
+
+* [MATLAB API](https://docs.hebi.us/tools.html#matlab-api): The MATLAB API is a collection of scripts that provide  “user-friendly” base functions to control the HEBI actuators. These base functions lay out the command structure for setting position, velocity, and effort as well as help complete the following:
+* * Lookup the connected modules
+* * Access feedback
+* * Perform forward and inverse kinematics, and compute jacobians
+* * Develop a trajectory and implement it
+* * Set safety parameters on the motions to restrict module motions to a desired range
