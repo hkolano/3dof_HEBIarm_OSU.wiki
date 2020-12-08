@@ -1,4 +1,5 @@
-##Description
+# Description
+
 The “real robot” we’ll be using for this project is a 3 DOF arm (that should be a 4 DOF arm) made of HEBI actuators. Each actuator is equipped with an optical encoder as well as torque and force sensors. The HEBI actuators are known for their ability to be backdriven easily for safe interaction with humans. Prof. Davidson purchased this set, un-assembled, in hopes to use it for Intro to Robotics II. We will be putting the arm together and getting it up and running. 
 
 **Sense:** The sensors will be each actuator’s internal encoder sensor and torque sensors. With the given HEBI-MATLAB API there are functions that access all of the possible feedback from the actuators. This can then be parsed to look specifically at the encoder and torque feedback.
