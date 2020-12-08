@@ -76,7 +76,7 @@ The native HEBI software used with the modules is called Scope. Aiden downloaded
 
 The following screenshot demonstrates that all three of the modules successfully connected to the Scope software, based on the green dots beside the module names on the left side of the screen.
 
-<img src="https://github.com/hkolano/3dof_HEBIarm_OSU/blob/main/Images/HEBIArmAssembled.jpg" width="720">
+<img src="https://github.com/hkolano/3dof_HEBIarm_OSU/blob/main/Images/Scope.jpg" width="720">
 
 **Task 6: Choose API**
 The team chose MATLAB as the programming language; this was upon recommendation from Prof. Davidson, as it is what he would prefer for class. Documentation for the MATLAB API can be found on the [HEBI Documentation](https://docs.hebi.us/tools.html#matlab-api) website. 
