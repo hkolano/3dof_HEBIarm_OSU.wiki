@@ -57,10 +57,14 @@ Task 1 was originally worth 10 points; these points were split into 5 each for T
 **Task 2: Mount Arm to 80/20**
 We acquired some 8020 from the scrap pile in Graf. The kit came with mounting materials for a double 8020 rail, so it was bolted to said rail and the rail was clamped to a table. Initially we had thought an H-bar would be sufficient, but given the high torques involved, clamping it to a table was a better option.
 
+<img src="https://github.com/hkolano/3dof_HEBIarm_OSU/blob/main/Images/HEBIArmAssembledWith8020.jpeg" width="720">
+
 **Task 3: Assemble the Power Supply and Adapter**
 Hannah wrote instructions and Natasha soldered. Natasha’s first attempt to solder the ground wire failed, and she didn’t have a solder sucker on hand, which made the removal very difficult. Lesson learned: also get a solder sucker when ordering soldering supplies.
 
 The picture below demonstrates the finished cable assembly.
+
+<img src="https://github.com/hkolano/3dof_HEBIarm_OSU/blob/main/Images/Solder_ShrinkWrap.jpeg" width="720">
 
 Hannah’s (informal) instructions can be found in the [soldering instructions document](https://docs.google.com/document/d/1QfzcP89LADyoXh9gQq1vzrBpQjMFA3mCPqD5te5XS5w/edit?usp=sharing).
 
@@ -71,6 +75,8 @@ The HEBI arm was successfully connected to power, and when it was plugged in, al
 The native HEBI software used with the modules is called Scope. Aiden downloaded the program and attempted to connect to the modules. This was more difficult than we anticipated, due to the network requirements of the modules. As we explain in the Setup document, the arms need to be permanently wired to a router via an ethernet cable. We found that, during setup, the laptop running the software also had to be wired to the router. After the modules were successfully connected and rebooted, the computer could be wirelessly connected to the same router for operation. However, we found that the consistency of that connection affected the smoothness of the robot’s movements, so, in the future, it might be best to have a wired connection to the computer as well. 
 
 The following screenshot demonstrates that all three of the modules successfully connected to the Scope software, based on the green dots beside the module names on the left side of the screen.
+
+<img src="https://github.com/hkolano/3dof_HEBIarm_OSU/blob/main/Images/HEBIArmAssembled.jpg" width="720">
 
 **Task 6: Choose API**
 The team chose MATLAB as the programming language; this was upon recommendation from Prof. Davidson, as it is what he would prefer for class. Documentation for the MATLAB API can be found on the [HEBI Documentation](https://docs.hebi.us/tools.html#matlab-api) website. 
