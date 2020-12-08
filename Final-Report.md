@@ -26,11 +26,11 @@ The majority of the bonus work will be in the “think” section. Once the robo
 |Description | Part number | Vendor | Unit price | Quantity | Total Price |
 | --- | --- | --- | --- | --- | --- |
 | 24 V 200W Power Supply | MWA220024A-12A (8 pin DIN output) | [Digitkey](https://www.digikey.com/en/products/detail/inventus-power/MWA220024A-12A/2765235) | $103.20 | 1 | $103.20 |
-| Output adapter | Switchcraft 62GB8FX (8 pin plug -> solder ends) | [Digitkey](https://www.digikey.com/en/products/detail/switchcraft-inc/62GB8FX/1289315?s=N4IgTCBcDaIMoHcCWAXAxgCzQJwIYDMUACANjAHEAhADgDEANEAXQF8g) | $14.94 | 1 | $4.94 |
-| Standard input cable | Like a desktop | [Digitkey](https://www.digikey.com/en/products/detail/inventus-power/67400-185-EB/7606680?s=N4IgTCBcDaIAQDYDsAWADGgtARgBwFZMBRAIRAF0BfIA) | $4.03 | 1 | $4.03 |
-| Solder | 1 oz lead free, flux core solder wire | [Digitkey](https://www.digikey.com/en/products/detail/chip-quik-inc/RASWLF-031-1OZ/9681997) | $7.06 | 1 | $7.06 |
-| Heat shrink 3/4" | Around the output adapter for safety | [Digitkey](https://www.digikey.com/en/products/detail/qualtek/Q2-F-RK2-3-4-01-6IN-12/1692277) | $3.75 | 1 | $3.75 |
-| Heat shrink 1/8" | For around each lead | [Digitkey](https://www.digikey.com/en/products/detail/qualtek/Q2-Z-RK1-1-8-01-6IN-28/1210237) | $1.26 | 1 | $1.26 |
+| Output adapter | Switchcraft 62GB8FX (8 pin plug -> solder ends) | [Digikey](https://www.digikey.com/en/products/detail/switchcraft-inc/62GB8FX/1289315?s=N4IgTCBcDaIMoHcCWAXAxgCzQJwIYDMUACANjAHEAhADgDEANEAXQF8g) | $14.94 | 1 | $4.94 |
+| Standard input cable | Like a desktop | [Digikey](https://www.digikey.com/en/products/detail/inventus-power/67400-185-EB/7606680?s=N4IgTCBcDaIAQDYDsAWADGgtARgBwFZMBRAIRAF0BfIA) | $4.03 | 1 | $4.03 |
+| Solder | 1 oz lead free, flux core solder wire | [Digikey](https://www.digikey.com/en/products/detail/chip-quik-inc/RASWLF-031-1OZ/9681997) | $7.06 | 1 | $7.06 |
+| Heat shrink 3/4" | Around the output adapter for safety | [Digikey](https://www.digikey.com/en/products/detail/qualtek/Q2-F-RK2-3-4-01-6IN-12/1692277) | $3.75 | 1 | $3.75 |
+| Heat shrink 1/8" | For around each lead | [Digikey](https://www.digikey.com/en/products/detail/qualtek/Q2-Z-RK1-1-8-01-6IN-28/1210237) | $1.26 | 1 | $1.26 |
 | --- | --- | --- | --- | Total | $124.24 |
 
 ## Software
