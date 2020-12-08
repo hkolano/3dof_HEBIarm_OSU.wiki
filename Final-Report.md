@@ -118,20 +118,20 @@ The three attributes of the CommandStruct object are _position_, _velocity_, and
 
 We found out that group.send(cmd) needs to be run continuously for the robot to hold its position. If the program is no longer sending, the modules power down.
 
-| Task # | Points     | Task Description                                                                                                                                        | Document     |
-|--------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|
-| 1      | 5          | Get the HEBI actuators built in a 3 DOF arm set up. This will be demonstrated with a picture.                                                           | Photo        |
-| 1.5    | 5          | Order power supply and adapter hardware                                                                                                                 | BOM          |
-| 2      | 5          | Mount to 80/20 railing/base frame. This will be demonstrated with a picture.                                                                            | Photo        |
-| 3      | 5          | Solder correct power supply to the actuator. This will be demonstrated with a picture.                                                                  | Photo        |
-| 4      | 10         | Hook up and power on the HEBI successfully. This will be demonstrated with a video.                                                                     | Video        |
-| 5      | 5          | Get the arm connected to the native HEBI software. This will be demonstrated with a photo.                                                              | Screenshot   |
-| 6      | 10         | Determine which software is the most user friendly. MATLAB, ROS, or Python. This will be demonstrated with the documentation for the software selected. | Website link |
-| 7      | 5          | Move one actuator with the native software, Scope. This will be demonstrated with a video.                                                              | Pending      |
-| 7.5    | 5          | Move one actuator with the selected software. This will be demonstrated with a video.                                                                   | Pending      |
-| 8      | 5          | Teleop control the whole arm (by giving joint angles). This will be demonstrated with a video.                                                          | Pending      |
-| 9      | 5          | Using software, be able to access the force feedback from the actuators. This will be demonstrated with a picture.                                      | Screenshot   |
-| 10     | 5          | Using software, be able to access the measured encoder position. This will be demonstrated with a picture.                                              | Screenshot   |
-| 11     | 10         | Set up a kinematic model with software API. This will be demonstrated with a picture.                                                                   | Photo        |
-| 12     | 20         | Get the actuator to move from point a to point b. This will be demonstrated with a video.                                                               |              |
-|        | Total: 100 |                                                                                                                                                         |              |
+| Task # | Points     | Task Description                                                                                                                                        |
+|--------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1      | 5          | Get the HEBI actuators built in a 3 DOF arm set up. This will be demonstrated with a picture.                                                           |
+| 1.5    | 5          | Order power supply and adapter hardware                                                                                                                 |
+| 2      | 5          | Mount to 80/20 railing/base frame. This will be demonstrated with a picture.                                                                            |
+| 3      | 5          | Solder correct power supply to the actuator. This will be demonstrated with a picture.                                                                  |
+| 4      | 10         | Hook up and power on the HEBI successfully. This will be demonstrated with a video.                                                                     |
+| 5      | 5          | Get the arm connected to the native HEBI software. This will be demonstrated with a photo.                                                              |
+| 6      | 10         | Determine which software is the most user friendly. MATLAB, ROS, or Python. This will be demonstrated with the documentation for the software selected. |
+| 7      | 5          | Move one actuator with the native software, Scope. This will be demonstrated with a video.                                                              |
+| 7.5    | 5          | Move one actuator with the selected software. This will be demonstrated with a video.                                                                   |
+| 8      | 5          | Teleop control the whole arm (by giving joint angles). This will be demonstrated with a video.                                                          |
+| 9      | 5          | Using software, be able to access the force feedback from the actuators. This will be demonstrated with a picture.                                      |
+| 10     | 5          | Using software, be able to access the measured encoder position. This will be demonstrated with a picture.                                              |
+| 11     | 10         | Set up a kinematic model with software API. This will be demonstrated with a picture.                                                                   |
+| 12     | 20         | Get the actuator to move from point a to point b. This will be demonstrated with a video.                                                               |
+|        | Total: 100 |                                                                                                                                                         |
