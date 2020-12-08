@@ -9,3 +9,8 @@ The “real robot” we’ll be using for this project is a 3 DOF arm (that shou
 **Think:** For the first segment of the project, the robot will not have a “world” state, only an internal state. It must use the joint encoders along with a forward kinematics model to determine the end effector position in the world’s coordinate space. For this first segment, the only planning involved will be the inverse kinematics/jacobians for planning a path from Point A to Point B in the world’s coordinate space. 
 
 The majority of the bonus work will be in the “think” section. Once the robot has sensed an obstacle, it needs to (1) figure out where the obstacle was in the world, (2) save that location in some sort of data structure, (3) decide what direction to try next based on the map and the goal position. 
+
+# Hardware and Software:
+## HEBI components:
+
+
