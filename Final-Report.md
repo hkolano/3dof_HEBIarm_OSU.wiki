@@ -48,6 +48,8 @@ The majority of the bonus work will be in the “think” section. Once the robo
 
 After acquiring the materials from Prof. Davidson, the arm was assembled in a 3DOF arm system. We essentially had HEBI’s standard 4DOF arm kit, so we assembled it according to HEBI’s instruction manual: https://docs.hebi.us/resources/kits/assyInstructions/A-2085-04_Manual.pdf. The picture below is the assembled arm, with ethernet cords connecting the modules. A provided power splitter sits in the first linkage. It has a direct connection to the power supply, and outputs power to all 3 modules. (If more modules were to be connected, a second power splitter would need to be used, in which case the third module would be powered from the second splitter.)
 
+<img src="https://github.com/hkolano/rob514_cameraproject/blob/master/Pictures/ScalingRuler.JPG" width="720">
+
 See the Hardware and Software section for the BOM. The purchases we made were from DigiKey.
 
 Task 1 was originally worth 10 points; these points were split into 5 each for Task 1 and Task 1.5, as indicated by bold in the task table.
