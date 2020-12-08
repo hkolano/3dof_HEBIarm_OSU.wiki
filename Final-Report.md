@@ -95,3 +95,4 @@ addpath(fullfile(currentDir , 'hebi'));
 hebi_load(); % explicitly pre-load library
 end
 ```
+2. Run HebiLookup. If all the modules aren’t listed, see the [Module Discovery section](https://docs.hebi.us/tools.html#module-discovery)
