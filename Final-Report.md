@@ -94,4 +94,4 @@ currentDir = fileparts(mfilename('fullpath'));
 addpath(fullfile(currentDir , 'hebi'));
 hebi_load(); % explicitly pre-load library
 end
-```MATLAB
+```
