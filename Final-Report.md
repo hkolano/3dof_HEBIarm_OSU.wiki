@@ -12,5 +12,12 @@ The majority of the bonus work will be in the “think” section. Once the robo
 
 # Hardware and Software:
 ## HEBI components:
-
-
+|Description | Item code | Quantity |
+| --- | --- | --- |
+| X5-4 Smart Robotic Joint | X5-4 Actuator | 2 | 
+| X5-9 Smart Robotic Joint | X5-9 Actuator | 1 |
+| 1.25” OD Aluminum Tube w/markers 300mm length | PM-2200-02 | 2 |
+| X5/8 T-Slot Mount Plate 25mm / 1” | A-2043-01 | 1 |
+| X-Series 1.25” Tube Adapter w/indexing pins (Output) | A-2038-02 | 2 |
+| X-Series 1.25” Tube Adapter w/indexing pins (Input) | A-2039-02 | 2 |
+| X-Series 90-Degree Bracket - Heavy Duty (RIGHT) | A-2040-01R | 1 |
