@@ -82,4 +82,17 @@ The following screenshot demonstrates that all three of the modules successfully
 The team chose MATLAB as the programming language; this was upon recommendation from Prof. Davidson, as it is what he would prefer for class. Documentation for the MATLAB API can be found on the [HEBI Documentation](https://docs.hebi.us/tools.html#matlab-api) website. 
 
 **Task 7: Move One Actuator with Scope**
-In Scope, on the Monitoring page, there are several sliders at the bottom. Depending on which are activated (checked), different control methods are used to rotate the modules. Moving one actuator at a time with Scope is demonstrated in the video. 
+In Scope, on the Monitoring page, there are several sliders at the bottom. Depending on which are activated (checked), different control methods are used to rotate the modules. Moving one actuator at a time with Scope is demonstrated in the video.
+
+**Task 8: Move One Actuator with MATLAB**
+Below are the main steps for controlling the arms with MATLAB. 
+1. Load the HEBI software. They suggest explicitly loading it with a function:
+
+`function [] = startup()`
+`% sets up libraries and should be started once on startup.`
+`currentDir = fileparts(mfilename('fullpath'));`
+`addpath(fullfile(currentDir , 'hebi'));`
+`hebi_load(); % explicitly pre-load library`
+`end`
+
+ 
