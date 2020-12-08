@@ -114,3 +114,6 @@ while toc < 1:
       toc;
 end
 ```
+The three attributes of the CommandStruct object are _position_, _velocity_, and _effort_. Any combination of these three attributes will move the arm. To complete the action, simply send a Command Struct to the actuator group. Position refers to the absolute angular position of the actuator in radians, and is in the same order as the group is defined. 
+
+We found out that group.send(cmd) needs to be run continuously for the robot to hold its position. If the program is no longer sending, the modules power down.
