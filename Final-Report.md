@@ -37,8 +37,8 @@ The majority of the bonus work will be in the “think” section. Once the robo
 * [Scope](https://docs.hebi.us/tools.html#scope-gui): This is HEBI’s GUI that allows basic tasks to be performed. These include: sending position, velocity, and effort commands, receiving feedback from the modules in a real-time graphical format, and naming modules. This GUI is useful for checking connectivity of the modules and each module to be able to name them; however, we found that using the MATLAB API allowed for much more customization and complex motions of the arm. Because of this the Scope GUI was used purely to set up the arm initially and check the module’s connection. 
 
 * [MATLAB API](https://docs.hebi.us/tools.html#matlab-api): The MATLAB API is a collection of scripts that provide  “user-friendly” base functions to control the HEBI actuators. These base functions lay out the command structure for setting position, velocity, and effort as well as help complete the following:
-* * Lookup the connected modules
-* * Access feedback
-* * Perform forward and inverse kinematics, and compute jacobians
-* * Develop a trajectory and implement it
-* * Set safety parameters on the motions to restrict module motions to a desired range
+ * Lookup the connected modules
+ * Access feedback
+ * Perform forward and inverse kinematics, and compute jacobians
+ * Develop a trajectory and implement it
+ * Set safety parameters on the motions to restrict module motions to a desired range
