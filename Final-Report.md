@@ -88,16 +88,12 @@ In Scope, on the Monitoring page, there are several sliders at the bottom. Depen
 Below are the main steps for controlling the arms with MATLAB. 
 1. Load the HEBI software. They suggest explicitly loading it with a function:
 
-`function [] = startup()
+`function [] = startup()`
+`% sets up libraries and should be started once on startup.`
+     `currentDir = fileparts(mfilename('fullpath'));`
+     `addpath(fullfile(currentDir , 'hebi'));`
+     `hebi_load(); % explicitly pre-load library`
+`end`
 
-% sets up libraries and should be started once on startup.
-
-     currentDir = fileparts(mfilename('fullpath'));
-
-     addpath(fullfile(currentDir , 'hebi'));
-
-     hebi_load(); % explicitly pre-load library
-
-end`
 
  
