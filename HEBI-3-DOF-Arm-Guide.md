@@ -70,6 +70,7 @@ If you're not connected to the arm, you can run:
 group = HebiUtils.newImitationGroup(numDevices)
 `  
 This will allow you to test whether the code compiles, without being physically connected.  
+
 4. Load the kinematic model from our hrdf file.      
 `
 kin = HebiKinematics('3dofDescription.hrdf');
