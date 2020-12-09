@@ -117,6 +117,86 @@ The three attributes of the CommandStruct object are _position_, _velocity_, and
 
 We found out that group.send(cmd) needs to be run continuously for the robot to hold its position. If the program is no longer sending, the modules power down.
 
+**Task 9 & 10: Access Force and Position Feedback**
+
+This function can be called to access the current sensor values:
+```
+fbk = group.getNextFeedback;
+```
+An individual type of feedback can be reached with its name:
+```
+fbk.position
+```
+The list of feedback types available for use  can be found in the Actuator Feedback documentation. In our code, we call getNextFeedback every time we send a command, in order to keep the sensor values up to date. 
+
+The results of a call:
+
+<img src="https://github.com/hkolano/3dof_HEBIarm_OSU/blob/main/Images/Feedback.png" width="720">
+
+**Task 11: Set up Kinematic Model With Software API**
+
+Typically, robots are defined with a URDF file, which stands for Universal Robot Description Format. However, the HEBI API uses a slightly different version, called an HRDF. HEBI basically preloaded the URDF values for the hardware that they produce, so the HRDF only needs to reference the part types and how they are mounted together. Thankfully, all we had to do was modify the existing 4-DOF HRDF with the actuators and link lengths we used. 
+
+<img src="https://github.com/hkolano/3dof_HEBIarm_OSU/blob/main/Images/HEBIHRDF.jpg" width="540">
+
+Then, all that needs to be done is run 
+```
+kin = HebiKinematics('3dofDescription.hrdf'); 
+```
+to access the kinematics. This structure can be used by the HEBI software to calculate forward and inverse kinematics, as well as jacobians and trajectory generation. 
+
+**Task 12: Move from Point A to Point B**
+
+Generating and executing trajectories along sets of points is fairly straightforward due to HEBI’s MATLAB API. Taking advantage of HEBI’s HRDF file to easily access the arm’s kinematics, we were able to use the builtin inverse kinematics  to generate the joint angles necessary to reach a specified point in space. Below is  a simple helper function that handles sets of cartesian waypoints and outputs all of the corresponding joint angles. 
+```
+function positions = getWaypoints(targets, fbk, kin)
+[rows, cols] = size(targets);
+positions = zeros(rows, cols);
+positions(1,:) = kin.getInverseKinematics('XYZ', targets(1,:),...
+		'InitialPositions', fbk.position);
+for i = 2:rows
+		disp(i)
+		positions(i,:) = kin.getInverseKinematics( 'XYZ',...
+targets(i,:),...'InitialPositions', positions(i-1,:));
+end
+disp(positions)
+end
+```
+
+To move the end effector to sets of target positions we took advantage of HEBI’s builtin trajectory generator. Below is code that handles both the generation and execution of trajectories between sets of joint configurations.
+
+```
+function [] = moveArm(positions, group, cmd, trajGen)
+     [rows, ~] = size(positions);
+     timeToMove = 4;
+     time = [0 timeToMove];
+     trajGen.setSpeedFactor(1);
+     for i = 2:rows
+	start = positions(i-1, :);
+	finish = positions(i, :);
+	trajectory = trajGen.newJointMove(...
+    	[start; finish],'Time',time);
+	HebiUtils.plotTrajectory(trajectory);
+	fbk = group.getNextFeedback();
+	t0 = fbk.time;
+	t = 0;
+    
+        while t < trajectory.getDuration()
+    	     fbk = group.getNextFeedback();
+             t = fbk.time - t0;
+    	     [cmd.position, cmd.velocity, ~] = trajectory.getState(t);
+    	     group.send(cmd);
+        end
+     end
+end
+```
+
+#  Final Thoughts:
+
+While this project may not have made great advancements in robotic technology and methods, it does serve as a learning tool for future graduate students to be able to experience programming and running a robotic arm. It provides a layout of useful features that HEBI has provided and dives into more detail than many of the HEBI documentation sites. We hope that this gives a good base foundation for the tasks that will be completed with HEBI in the Intro to Robotics II course.
+
+
+
 | Task # | Points     | Task Description                                                                                                                                        |
 |--------|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1      | 5          | Get the HEBI actuators built in a 3 DOF arm set up. This will be demonstrated with a picture.                                                           |
