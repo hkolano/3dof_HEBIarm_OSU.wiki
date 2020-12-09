@@ -38,7 +38,7 @@ HEBI’s instructions for using MATLAB to control the arms is on their [document
 
 You can either download the files directly from the website, or you can pull our code from GitHub. The main benefit of pulling our code is that we have set up an HRDF file. If you are familiar with URDF files, this is similar, except specialized for HEBI parts. It describes the kinematics of the robot arm, and can be used by the HEBI software to calculate forward and inverse kinematics, as well as path planning. 
 
-Script Necessities
+### **Script Necessities**
 Example code: [https://github.com/HebiRobotics/hebi-matlab-examples](https://github.com/HebiRobotics/hebi-matlab-examples)
 Additionally, you can reference our code on github: [https://github.com/hkolano/3dof_HEBIarm_OSU](https://github.com/hkolano/3dof_HEBIarm_OSU)
 
