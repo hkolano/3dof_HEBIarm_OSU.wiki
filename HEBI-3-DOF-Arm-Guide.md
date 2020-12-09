@@ -65,15 +65,15 @@ serials = {
     'X-00148' };
 group = HebiLookup.newGroupFromSerialNumbers(serials);
 ```
-If you're not connected to the arm, you can run:  
+If you're not connected to the arm, you can run:    
 `
 group = HebiUtils.newImitationGroup(numDevices)
-`
-This will allow you to test whether the code compiles, without being physically connected.   
-4. Load the kinematic model from our hrdf file.  
+`  
+This will allow you to test whether the code compiles, without being physically connected.
+4. Load the kinematic model from our hrdf file.      
 `
 kin = HebiKinematics('3dofDescription.hrdf');
-`
+`  
 Information on how to add to or change the HRDF can be found in the [HEBI Documentation](https://docs.hebi.us/tools.html#robot-description-format).
 
 ### **Script Extras**
